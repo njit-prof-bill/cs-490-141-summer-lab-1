@@ -2,16 +2,14 @@
 
 ## My Name
 
-Bill McCann
+Santiago Hoyos
 
 ## Favorite Technology
 
-VS Code
+Claude and ChatGPT
 
 ## Non-technical Hobby
 
-- Skiing
-- Running, Swimming, Biking
 - Gaming
 
 ## Favorite Cartoon
